@@ -1,0 +1,72 @@
+{
+  "note": "Invented business. Every name, phone number, price and address here is made up. Phone numbers use the 555-01xx range reserved for fiction, and web addresses end in .example.",
+  "name": "Juniper & Bone Grooming",
+  "kind": "dog groomer",
+  "city": "Chicago, IL",
+  "phone": "(312) 555-0150",
+  "website": "juniperandbone.example",
+  "handoff": { "name": "Theo", "role": "the front desk", "phone": "(312) 555-0163" },
+  "services": [
+    { "id": "nails", "name": "nail trim", "keywords": ["nail", "nails", "claws"] },
+    { "id": "bath", "name": "bath and brush", "keywords": ["bath", "wash", "brush"] },
+    { "id": "groom", "name": "full groom", "keywords": ["full groom", "groom", "haircut", "cut"] }
+  ],
+  "faq": [
+    {
+      "id": "hours",
+      "topic": "Hours",
+      "answer": "We're open Tuesday to Saturday, 8 AM to 5 PM. We're closed Sunday and Monday.",
+      "keywords": ["hours", "open", "close", "closed", "closing", "sunday", "monday", "weekend"]
+    },
+    {
+      "id": "prices",
+      "topic": "Prices",
+      "answer": "A bath and brush starts at $45. A full groom starts at $70 for small dogs and $95 for large dogs. A nail trim is $15.",
+      "keywords": ["price", "prices", "cost", "costs", "how much", "charge", "rates", "fee"]
+    },
+    {
+      "id": "walk-ins",
+      "topic": "Walk-ins",
+      "answer": "We take walk-ins for nail trims only, Tuesday to Friday from 2 to 4 PM. Everything else needs an appointment.",
+      "keywords": ["walk in", "walk ins", "walkin", "walkins", "drop by", "without an appointment"]
+    },
+    {
+      "id": "vaccines",
+      "topic": "Vaccinations",
+      "answer": "Every dog needs a current rabies vaccination. Please bring proof, or ask your vet to email it to us before the visit.",
+      "keywords": ["vaccine", "vaccines", "vaccination", "vaccinations", "rabies", "shots"]
+    },
+    {
+      "id": "cancellations",
+      "topic": "Cancellations",
+      "answer": "Please give us 24 hours' notice to cancel or move an appointment. Late cancellations cost $20.",
+      "keywords": ["cancel", "cancellation", "cancellations", "reschedule", "move my appointment", "late fee"]
+    },
+    {
+      "id": "cats",
+      "topic": "Dogs only",
+      "answer": "We groom dogs only, so we can't take cats.",
+      "keywords": ["cat", "cats", "kitten"]
+    },
+    {
+      "id": "parking",
+      "topic": "Parking",
+      "answer": "There's free street parking on our block, and a loading zone out front for drop-offs.",
+      "keywords": ["parking", "park"]
+    },
+    {
+      "id": "duration",
+      "topic": "How long it takes",
+      "answer": "A bath and brush takes about an hour, and a full groom takes two to three hours. We'll text you when your dog is ready.",
+      "keywords": ["how long", "pick up", "pickup", "ready"]
+    }
+  ],
+  "slots": [
+    { "id": "tue-1400", "start": "2027-01-05T14:00" },
+    { "id": "wed-1000", "start": "2027-01-06T10:00" },
+    { "id": "thu-0900", "start": "2027-01-07T09:00" },
+    { "id": "thu-1300", "start": "2027-01-07T13:00" },
+    { "id": "fri-1100", "start": "2027-01-08T11:00" },
+    { "id": "sat-0900", "start": "2027-01-09T09:00" }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "note": "Invented callers for the demo. Their names, dogs and phone numbers are made up.",
+  "callers": [
+    {
+      "id": "priya",
+      "name": "Priya",
+      "about": "Asks about walk-ins and prices",
+      "voice": "lily",
+      "lines": [
+        "Hi, do you take walk-ins for a nail trim?",
+        "And how much is that?",
+        "Great, thanks!"
+      ]
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus",
+      "about": "Books a full groom",
+      "voice": "brian",
+      "lines": [
+        "I'd like to book a full groom for my poodle.",
+        "Wednesday at 10 works.",
+        "Marcus Bell.",
+        "312 555 0142.",
+        "No, that's it. Thanks."
+      ]
+    },
+    {
+      "id": "elena",
+      "name": "Elena",
+      "about": "Leaves a message about her dog",
+      "voice": "lily",
+      "lines": [
+        "Hi, can I leave a message for the groomer?",
+        "Elena Ruiz.",
+        "It's 773-555-0119.",
+        "Biscuit had a red patch on his belly after Saturday's bath. Could someone call me about it?",
+        "No, that's all. Thank you."
+      ]
+    },
+    {
+      "id": "tom",
+      "name": "Tom",
+      "about": "Asks for a person",
+      "voice": "george",
+      "lines": [
+        "Wait, am I talking to a robot?",
+        "Okay. Can I talk to a real person?",
+        "No, I'd rather talk to someone."
+      ]
+    },
+    {
+      "id": "luis",
+      "name": "Luis",
+      "about": "Asks something the FAQ doesn't cover",
+      "voice": "brian",
+      "lines": [
+        "Do you offer teeth cleaning for dogs?"
+      ]
+    }
+  ]
+}
